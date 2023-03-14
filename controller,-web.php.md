@@ -15,7 +15,8 @@ UserController.php
 날짜 방식 바꾸는 법
 models/User.php에
 `use Carbon\Carbon;`
-`public function getCreatedAtAttribute($value)
+
+   public function getCreatedAtAttribute($value)
     {
         return Carbon::parse($value)->format('Y/m/d H:i:s');
     }
@@ -23,4 +24,5 @@ models/User.php에
     public function getUpdatedAtAttribute($value)
     {
         return Carbon::parse($value)->format('Y/m/d H:i:s');
-    }` 추가
+    } 
+추가
